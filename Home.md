@@ -1,8 +1,4 @@
-# Conteúdo
+# Seja bem-vindo a wiki do repositório de pipelines!
 
-1. [Como obter logs completos de uma run](readingLogs.md#como-obter-logs-completos-de-uma-run)
-
-2. [Como deletar Flows usando Python](deleteFlows.md#como-deletar-flows-usando-python)
-
-3. [Como funciona o table alias no DBT](aliasDBT.md#como-funciona-o-table-alias-no-dbt)
+Use o navegador na esquerda para encontrar tutoriais relacionados a esse repositório
 
