@@ -16,7 +16,7 @@ Ocorre que muitas vezes nos deparamos com logs pouco informativos. Por exemplo, 
 Exception: There are no results here. This probably indicates that the task failed.
 ```
 
-Nesse caso, é possível usar a CLI `kubectl` para obter logs mais completos. Para usar essa CLI você precisa fazer a instalação seguindo o passo-a-passo descrito na [documentação](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl) da GCP. Após a instalação, basta rodar o seguinte comando para obter os logs da materialização em dev:
+Nesse caso, é possível usar a CLI `kubectl` para obter logs mais completos. Para usar essa CLI você precisa fazer a instalação seguindo o passo-a-passo descrito na [documentação](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl) da GCP. Após a instalação e adição das credenciais, basta rodar o seguinte comando para obter os logs da materialização em dev:
 
 ```bash
 kubectl logs -n prefect deploy/dbt-rpc-dev
