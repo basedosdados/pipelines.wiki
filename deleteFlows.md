@@ -1,5 +1,7 @@
 # Como deletar Flows usando Python
 
+**Atenção:** Para execução dos scripts descritos neste tutorial é preciso ter as variáveis de ambiente do Prefect configuradas (ver README no repositório principal) e a versão 4.0.0 do Selenium
+
 É comum ter que deletar flows em produção ou em desenvolvimento depois de uma alteração específica do Flow ou depois uma alteração geral em todas as pipelines. É possível deletar esses flows na própria UI do Prefect clicando no ícone de lixeira no canto superior direito da página do Flow. O problema dessa solução, contudo, é que quando você precisa deletar muitos flows, você irá gastar muito tempo deletando um por um. Felizmente, é possível usar o cliente em python do prefect para deletar vários flows de uma vez.
 
 Para deletar apenas um flow via python, use o seguinte snippet:
@@ -23,7 +25,7 @@ client.graphql(
 
 Em que a variável `flow_id` é o id do flow que você deseja deletar. Esse id é criado no momento de registro do flow e também pode ser consultado na UI do prefect.
 
-Para deltar todas as versões de um dado flow, basta alterar o argumento no método `client.graphql`:
+Para deletar todas as versões de um dado flow, basta alterar o argumento no método `client.graphql`:
 
 ```python
 flow_group_id = "{flow_hash}"
@@ -48,9 +50,10 @@ Dessa vez, porém, deve-se usar o id do grupo do Flow de interesse, também disp
 from prefect.client import Client
 from selenium import webdriver
 from selenium.webdriver.common.by import By
+from time import sleep
 
 options = webdriver.ChromeOptions()
-options.headless = False
+options.headless = True
 options.add_experimental_option("prefs", {
   "download": {"prompt_for_download": False} })
 options.add_experimental_option('useAutomationExtension', False)
@@ -58,6 +61,7 @@ options.add_experimental_option('useAutomationExtension', False)
 driver = webdriver.Chrome(options=options)
 url = 'http://prefect-ui.prefect.svc.cluster.local:8080/default?flows'
 driver.get(url)
+sleep(10)
 elements = driver.find_elements_by_class_name("link")
 
 flow_group_ids=[]
@@ -68,9 +72,8 @@ for element in elements:
         flow_group_ids.append(link.split('/')[-1])
 
 
+client = Client()
 for flow_group_id in flow_group_ids:
-    print(f'delete {flow_group_id}')
-    client = Client()
     client.graphql(
         """
         mutation {
@@ -80,6 +83,8 @@ for flow_group_id in flow_group_ids:
         }
         """ % flow_group_id
     )
+    print(f'delete {flow_group_id}')
+        
 
 driver.close()
 ```
