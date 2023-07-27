@@ -39,6 +39,15 @@
 
 # Processo de desenvolvimento
 
+## Nomeação de Branch para Registro de Fluxo e Criação de Imagem Docker
+Para garantir um fluxo eficiente através das actions `Register flows (staging)` e `Build Docker image`, é fundamental seguir uma premissa importante: todas as branches devem iniciar com o prefixo `staging/`.
+
+Ao adotar essa convenção, as duas actions poderão ser executadas corretamente, permitindo que você prossiga com as etapas do processo de criação de pipeline sem problemas. Caso contrário, as ações serão ignoradas `(skip)`, o que tornará inviável o teste no Prefect. Sem a imagem e o registro atualizados da sua pipeline, a continuidade do processo será comprometida.
+
+Portanto, aconselhamos enfaticamente que você siga a padronização de nomear suas branches da seguinte forma: `staging/<nome_do_seu_dataset>`. Essa abordagem nos ajudará a manter uma padronização consistente e facilitará a manutenção das branches ao longo do tempo.
+
+Seguindo essas diretrizes, poderemos garantir uma execução suave e bem-sucedida de nossos fluxos de trabalho e pipelines. Caso tenha alguma dúvida sobre a nomeação de branches ou qualquer aspecto do processo, sinta-se à vontade para entrar em contato com a equipe para obter assistência.
+
 ## O Flow não foi registrado no prefect:
 Ações a tomar:
 * Verificar se o PR tem conflitos - consertar conflitos
