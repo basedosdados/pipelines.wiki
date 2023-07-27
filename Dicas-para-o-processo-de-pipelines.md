@@ -55,7 +55,7 @@ Ações a tomar:
 
 # Levando os dados de dev pra prod
 
-## A action de `sync-dbt-schema`trouxe alguns outros arquivos extras
+## A action de `sync-dbt-schema` trouxe alguns outros arquivos extras
 * Você pode usar o comando `git restore` pra puxar o arquivo na master
 
 
