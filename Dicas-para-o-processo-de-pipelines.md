@@ -53,7 +53,8 @@ Ações a tomar:
 * Verificar se o PR tem conflitos - consertar conflitos
 * Verificar se a pipeline está listada no arquivo `pipelines/datasets/__init__.py` - incluir no arquivo
 * Tentar fazer um novo commit com comentário nas tasks ao invés dos flows
-* Tentar fazer um novo commit renomeando o flow 
+* Tentar fazer um novo commit renomeando o flow
+* Tentar mudanças em algum comentário do arquivo e não na diagramação do arquivo. `(pular linhas ou excluir linhas vazias) `
 
 ## O run_dbt_model falhou:
 * Primeiro, leia o log do prefect com muita atenção, muitas vezes ali tá bem indicado o que aconteceu
