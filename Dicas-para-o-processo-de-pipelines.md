@@ -72,29 +72,30 @@ Ações a tomar:
 # Comandos úteis do git para melhorar o fluxo de desenvolvimento
 
 ### Verificar a branch atual e suas divergências com a branch remota
-- git status
+- `git status`
 
 ### Atualizar a branch local com a branch remota
-- git pull
+- `git pull`
 
 ### Enviar modificações para a branch remota
-- git push
+- `git push`
 
-### formas de atualizar a [branch local com a master](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
+### 2 formas de atualizar a [branch local com a master](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
 
 Realizando um commit de merge:
- - git merge master
-Com rebase:
- - git pull origin master --rebase
+ - `git merge master`
+
+Realizando um rebase:
+ - `git pull origin master --rebase`
 
 ### [Arquivar](https://www.atlassian.com/br/git/tutorials/saving-changes/git-stash) alterações inacabadas na branch
 Bastante útil quando se trabalha em diversas branches e as modificações ainda não estão prontas para serem enviadas a master
 
 Arquiva modificações:
-- git stash
+- `git stash`
 
 Desarquiva modificações:
-- git stash pop
+- `git stash pop`
 
 
 
