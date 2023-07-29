@@ -90,7 +90,10 @@ Alternar entre branches:
 
 - `git checkout <nome_da_branch>`
 
-Alterando 
+Histórico de commits:
+
+- `git log`
+
 
 ### [Arquivar](https://www.atlassian.com/br/git/tutorials/saving-changes/git-stash) alterações inacabadas na branch
 Bastante útil quando se trabalha em diversas branches e as modificações ainda não estão prontas para serem enviadas a master
