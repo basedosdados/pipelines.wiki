@@ -51,6 +51,10 @@ Ações a tomar:
 * Tentar fazer um novo commit renomeando o flow
 * Tentar mudanças em algum comentário do arquivo e não na diagramação do arquivo (pular linhas ou excluir linhas vazias).
 
+## O Schedules não foi registrado no prefect:
+Ações a tomar:
+* Revisar os parâmetros que estão como `required` no seu `flow` e não estão no `schedules`
+
 ## O run_dbt_model falhou:
 * Primeiro, leia o log do prefect com muita atenção, muitas vezes ali tá bem indicado o que aconteceu
 * Se a mensagem recebida for: `Exception: There are no results here. This probably indicates that the task failed.` o mais provável é que o dbt não encontrou o seu modelo isso pode acontecer por que:
@@ -103,8 +107,6 @@ Bastante útil quando se trabalha em diversas branches e as modificações ainda
 
 ### Desarquiva modificações:
 - `git stash pop`
-
-
 
 
 
