@@ -1,4 +1,5 @@
-# Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localmente, usando o repositório [`queries-basedosdados-dev`](https://github.com/basedosdados/queries-basedosdados-dev): 
+# Como configurar para rodar um modelo dbt localmente
+Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localmente, usando o repositório [`queries-basedosdados-dev`](https://github.com/basedosdados/queries-basedosdados-dev): 
 
 ## Acessar o diretório
 * Comando para acessar o diretório: ` cd <path/do/seu/clone/queries-basedosdados-dev>` 
@@ -11,14 +12,16 @@
 É muito importante garantir que a versão está atualizada na venv antes dos próximos passos.
 * Comando para atualizar o `pip`: `python -m pip install --upgrade pip`
 
-## Instalando as dependências
+## Instar as dependências
 * Com o `pip` atualizado, instalar as dependências do `requirements.txt`:  `pip install -r /path/to/requirements.txt`
 
-## Alterando as credenciais em `profiles.yml`:
+## Alterar as credenciais em `profiles.yml`:
 * Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`. Agora o caminho precisa apontar para a sua credencial local. Sugerimos criar uma cópia do arquivo `profiles.yml` original, mantendo as credenciais da cloud.
-* O caminho para a credencial local deve ser inserido no campo `keyfile:`
+* O caminho para a credencial local deve ser inserido no campo `keyfile:
 
-## Pronto, agora você já tem seu ambiente configurado para desenvolver e rodas os seu modelo (ou modelos) da sua máquina local.
+Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar o seu modelo (ou modelos) da sua máquina local.
+
+## Como fazer o teste?
 ### Rodando com o `dbt run`:
 * Comando para executar o modelo: `dbt run --select <path/to/my_model.sql> --profiles-dir <path/to/profiles.yml>`
 * É importante ressaltar, caso tenha criado uma cópia do arquivo `profiles.yml`, a necessidade de passar a flag `--profiles-dir` apontando para o arquivo modificado.
