@@ -88,3 +88,55 @@ for flow_group_id in flow_group_ids:
 
 driver.close()
 ```
+### Deletando os todos flows_runs de flows arquivados via Python
+
+Outra forma de cancelar as runs de flows arquivados é capturando os id's dessas runs via api UI do Prefect e então deletá-las, como no snippet abaixo:
+
+```python
+import pandas as pd
+import json
+import requests
+from prefect import Client
+
+### pra esse código funcionar precisa:
+# ativar a .venv e carregar as variáveis de .env
+# source /pipelines/.venv/bin/activate
+# source /pipelines/.env
+
+
+client = Client()
+
+get_scheduled_flow_runs_from_archived_flows = """{
+  flow(where: {archived: {_eq: true}, flow_runs: {auto_scheduled: {_eq: true}}}){
+    id
+    flow_runs(where: {state: {_eq: "Scheduled"}}){
+      state
+      id
+      scheduled_start_time
+    }
+  }
+}"""
+
+r = client.graphql(
+                query= get_scheduled_flow_runs_from_archived_flows
+            )
+
+def delete_flow_run_mutation(flow_run_id):
+    mutation =         """
+        mutation {
+        delete_flow_run(input: {flow_run_id: "%s"}) {
+            success
+        }
+        }
+        """ % flow_run_id
+    return mutation
+
+for flow in r['data']['flow']:
+    print("\nflow_id: "+flow['id'])
+    for scheduled_run in flow["flow_runs"]:
+        flow_run_id = scheduled_run["id"]
+        mutation = delete_flow_run_mutation(flow_run_id=flow_run_id)
+        client.graphql(query= mutation)
+        print(f'\t- delete {flow_run_id}\t- scheduled_start_time: {scheduled_run["scheduled_start_time"]}')
+
+```
