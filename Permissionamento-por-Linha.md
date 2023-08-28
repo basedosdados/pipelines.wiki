@@ -15,7 +15,7 @@ Para fazer o permissionamento por linha incluir os seguintes post-hooks no confi
 
 Não é necessário alterar o dbt_project.yaml
 
-## Para incluir o permissionamento por linha: Modelo DBT Incremental
+## No Modelo DBT Incremental
 Para aplicar permissões por linha no Modelo DBT Incremental, é necessário remover todas as restrições para permitir que o modelo acesse a tabela. Em seguida, as restrições podem ser reativadas. Antes de executar o `post_hook`, é importante usar `pre_hook = "DROP ALL ROW ACCESS POLICIES ON {{ this }}"`. Caso contrário, ocorrerá um erro de "Access Denied".
 ```sql       
         pre_hook = "DROP ALL ROW ACCESS POLICIES ON {{ this }}",
