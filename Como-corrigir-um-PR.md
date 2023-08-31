@@ -17,6 +17,6 @@
 
 ### Verificar nos metadados:
   * O conjunto tem fonte externa
-  * Quase todos os campos devem estar preenchidos. O único campo não obrigatório é `Arquivos auxiliares`
+  * Todos os campos devem estar preenchidos. O único campo não obrigatório é `Arquivos auxiliares`
   * Nome da tabela tem que ser mais amigável a leitura (com acentos, conjunções e letra maiúscula)
   * Ordem das colunas igual no django e no BQ
