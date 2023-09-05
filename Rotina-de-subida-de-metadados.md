@@ -24,7 +24,7 @@
 
 2. No campo `Coverages`: preencher a cobertura temporal de cada tabela.
 
-3. Em `Datasets` acesse a `Table` e abra o campo `Columns`: preencher o `link com diretórios`, `Observation Level` e `Partições no Bigquery` a nível de coluna.
+3. Em `Datasets` acesse a `Table` e abra o campo `Columns`: preencher o `link com diretórios`, `Observation Level` e `Partições no Bigquery` a nível de coluna quando existirem.
 
 ### Etapa 4: verificação final
 - Calma lá! 
