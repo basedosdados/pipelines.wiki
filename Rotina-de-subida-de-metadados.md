@@ -9,12 +9,12 @@
 
 3. Usar a função da Laura para subir colunas e seus metadados.
 
-4. Abra o `Dataset` e preencha os metadados
+4. Abra o `Dataset` e preencha os metadados.
 
 5. Abra cada tabela e preencha os metadados da tabela. ex. Version; Description; Published by e etc.
 
 ### Etapa 2: verificação
-Calma lá! 
+- Calma lá! 
 1. Abra basedosdados.org e acesse o conjunto. Em seguida selecione a(s) tabela(s) que foram preenchida(s).
 2. Verifique se tudo foi preenchido.
 
@@ -27,6 +27,6 @@ Calma lá!
 3. Em `Datasets` acesse a `Table` e abra o campo `Columns`: preencher o `link com diretórios`, `Observation Level` e `Partições no Bigquery` a nível de coluna.
 
 ### Etapa 4: verificação final
-Calma lá! 
+- Calma lá! 
 1. Atualize a(s) tabela(s) que foram preenchida(s).
 2. Verifique se tudo foi preenchido. Faça a Chefa Feliz! 
