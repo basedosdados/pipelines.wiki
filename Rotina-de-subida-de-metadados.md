@@ -11,7 +11,7 @@
 
 4. Abra o `Dataset` e preencha os metadados.
 
-5. Abra cada tabela e preencha os metadados da tabela. ex. Version; Description; Published by e etc.
+5. Dentro do `Dataset` acesse `Table` e abra cada tabela para preencher os metadados. ex. **Version**; **Description**; **Published by **e etc.
 
 ### Etapa 2: verificação
 - Calma lá! 
