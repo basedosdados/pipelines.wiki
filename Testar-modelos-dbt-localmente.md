@@ -17,23 +17,26 @@ Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localm
 
 ## Alterar as credenciais em `profiles.yml`:
 * Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`. Agora o caminho precisa apontar para a sua credencial local. Sugerimos criar uma cópia do arquivo `profiles.yml` original, mantendo as credenciais da cloud.
-* O caminho para a credencial local deve ser inserido no campo `keyfile:
+
+* Cria uma pasta na sua home chamada .dbt
+* Levar a cópia do arquivo profiles.yaml para a pasta
+* Altera o caminho para a credencial local no campo `keyfile`:
 
 Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar o seu modelo (ou modelos) da sua máquina local.
 
 ## Como fazer o teste?
 ### Rodando com o `dbt run`:
-* Comando para executar o modelo: `dbt run --select <path/to/my_model.sql> --profiles-dir <path/to/profiles.yml>`
-* É importante ressaltar, caso tenha criado uma cópia do arquivo `profiles.yml`, a necessidade de passar a flag `--profiles-dir` apontando para o arquivo modificado.
+* Comando para executar o modelo: `dbt run --select <path/to/my_model.sql>
+* É importante ressaltar, caso a cópia do arquivo `profiles.yml` não esteja na pasta `home/.dbt`, é necessário passar a flag `--profiles-dir` apontando para o arquivo.
 
 ### Outros exemplos com o `dbt run`:
 ```
-$ dbt run --select my_dbt_project_name   # runs all models in your project
-$ dbt run --select my_dbt_model          # runs a specific model
-$ dbt run --select path.to.my.models     # runs all models in a specific directory
-$ dbt run --select my_package.some_model # run a specific model in a specific package
-$ dbt run --select tag:nightly           # run models with the "nightly" tag
-$ dbt run --select path/to/models        # run models contained in path/to/models
-$ dbt run --select path/to/my_model.sql  # run a specific model by its path
+$ dbt run --select my_dbt_project_name           # runs all models in your project
+$ dbt run --select my_dbt_model                  # runs a specific model
+$ dbt run --select path.to.my.models             # runs all models in a specific directory
+$ dbt run --select my_package.some_model         # run a specific model in a specific package
+$ dbt run --select tag:nightly                   # run models with the "nightly" tag
+$ dbt run --select /models/dataset               # run models contained in /models/dataset
+$ dbt run --select /models/dataset/my_model.sql  # run a specific model by its path
 ```
 Mais informações: https://docs.getdbt.com/reference/node-selection/syntax
