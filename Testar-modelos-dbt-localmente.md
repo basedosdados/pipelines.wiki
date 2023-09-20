@@ -17,9 +17,8 @@ Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localm
 
 ## Alterar as credenciais em `profiles.yml`:
 * Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`. Agora o caminho precisa apontar para a sua credencial local. Sugerimos criar uma cópia do arquivo `profiles.yml` original, mantendo as credenciais da cloud.
-
-* Cria uma pasta na sua home chamada .dbt
-* Levar a cópia do arquivo profiles.yaml para a pasta
+* Cria uma pasta na sua `/home` chamada `.dbt`
+* Levar a cópia do arquivo `profiles.yaml` para a pasta
 * Altera o caminho para a credencial local no campo `keyfile`:
 
 Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar o seu modelo (ou modelos) da sua máquina local.
