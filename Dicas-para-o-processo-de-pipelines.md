@@ -50,7 +50,7 @@ Ações a tomar:
 * Tentar fazer um novo commit com comentário nas tasks ao invés dos flows
 * Tentar fazer um novo commit renomeando o flow
 * Tentar mudanças em algum comentário do arquivo e não na diagramação do arquivo (pular linhas ou excluir linhas vazias).
-* Caso o seu PR mexa em uma util que afete muitos flows, faça uma branch separada só para conserto dessa util mergeie na master e continue o processo de desenvolvimento. Ter que registrar muitos flows atrapalha o processo de desenvolvimento.
+* Caso o seu PR mexa em uma util que afete muitos flows, faça uma branch separada só para conserto dessa util, mergeie na master e continue o processo de desenvolvimento. Ter que registrar muitos flows atrapalha o processo de desenvolvimento.
 
 ## O Schedules não foi registrado no prefect:
 Ações a tomar:
