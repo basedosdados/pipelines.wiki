@@ -40,7 +40,7 @@
 # Processo de desenvolvimento
 
 ## Nomeação de Branch
-Para garantir um fluxo eficiente através das actions `Register flows (staging)` e `Build Docker image`, é fundamental seguir uma premissa importante: todas as branches devem iniciar com o prefixo `staging/`.
+Para garantir o funcionamento das actions `Register flows (staging)` e `Build Docker image` a branch deve iniciar com o prefixo `staging/`.
 * Exemplo: `staging/br_bcb_agencia`
 
 ## O Flow não foi registrado no prefect:
