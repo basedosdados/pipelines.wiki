@@ -36,7 +36,7 @@ models:
           - not_null
 ```
 
-Chaves únicas com mais de uma coluna
+#### Chaves únicas com mais de uma coluna
 
 ```yaml
 version: 2
@@ -47,7 +47,7 @@ models:
       - unique:
           column_name: "(country_code || '-' || order_id)" 
 ```
-Chaves únicas com mais de uma coluna para bases grandes
+#### Chaves únicas com mais de uma coluna para bases grandes
 
 ```yaml
 models:
