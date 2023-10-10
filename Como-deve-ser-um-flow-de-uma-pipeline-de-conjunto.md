@@ -1,11 +1,18 @@
-1. Check for updates:  
+### 1. Check for updates:  
  Verifica na fonte original se existem dados mais atualizados que os metadados, caso não exista utilizar um método que o flow seja cancelado
-2. Extract and Load:  
+### 2. Extract and Load:  
  Buscar contruir as tasks para que apenas extraia os dados e suba no BQ 
-3. A transformação dos dados rola via dbt na task execute dbt model
-3. Permissionamento:  
+### 3. Transform:  
+  A transformação dos dados rola via dbt na task execute dbt model
+### 4. Tests:
+  Depois da etapa de transformação, enquanto a pipeline está em desenvolvimento, é necessário passar por alguns testes essenciais:  
+* Conexão com diretórios
+* Não nulidade de certas colunas
+* Chaves únicas
+* Nenhuma coluna é inteiramente nula
+### 5. Permissionamento:  
  Usando row acces policy ajusta o permissionamento da base
-4. Update metadata:
- Atualiza os metadados através de uma consulta no BQ após o execute_dbt_model rodar 
+### 6. Update metadata:
+ Atualiza os metadados através de uma consulta no BQ após o execute_dbt_model rodar
 
  
