@@ -1,4 +1,4 @@
-* Contexto: Ocorreu durante a última sprint que a pipeline do stf estava rodando dentro de todas as outras pipelines em produção. 
+* Contexto: Ocorreu durante a última sprint, a pipeline do stf estava rodando dentro de todas as outras pipelines em produção. 
 
 ***
 
