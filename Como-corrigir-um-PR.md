@@ -11,6 +11,7 @@
   * o time_delta na task `update_django_metadata` está igual a querie no repositório de `queries-basedosdados`
   * há a necessidade do `upstream_tasks = wait_upload_table` (para casos onde `bq_last_update=True`) na task `update_django_metadata`
   * o nome do flow foi linkado ao final com o `schedule` correto
+  * dentro do flow tem apenas tasks, parametros e cases (o arquivo de flow não é um espaço de codar, apenas de gerenciar o fluxo das tasks) 
 
 ### Verificar no BQ:
   * os dados tem a cobertura temporal conforme indicada nos metadados
