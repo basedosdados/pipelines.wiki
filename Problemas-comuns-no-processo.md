@@ -17,3 +17,7 @@ Ações a tomar:
 * Se a mensagem recebida for: `Exception: There are no results here. This probably indicates that the task failed.` o mais provável é que o dbt não encontrou o seu modelo isso pode acontecer por que:
   * o seu conjunto não está listado no arquivo `dbt_projects.yaml`
   * o nome do `table_id.sql` está diferente do `schema.yaml`
+
+## Pipeline rodando dentro de outros flows.
+***
+* Não pode haver código python dentro de nenhum flow. Isso ocasiona que o bloco de código python seja reproduzido em todos os outros flows de maneira automática.
