@@ -19,5 +19,4 @@ Ações a tomar:
   * o nome do `table_id.sql` está diferente do `schema.yaml`
 
 ## Pipeline rodando dentro de outros flows.
-***
 * Não pode haver código python dentro de nenhum flow. Isso ocasiona que o bloco de código python seja reproduzido em todos os outros flows de maneira automática.
