@@ -1,12 +1,12 @@
 # Como configurar para rodar um modelo dbt localmente
-Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localmente, usando o repositório [`queries-basedosdados-dev`](https://github.com/basedosdados/queries-basedosdados-dev): 
+Um -- breve -- passo a passo de como rodar um modelo localmente, usando o repositório [`queries-basedosdados-dev`](https://github.com/basedosdados/queries-basedosdados-dev): 
 
 ## Acessar o diretório
 * Comando para acessar o diretório: ` cd <path/do/seu/clone/queries-basedosdados-dev>` 
 
 ## Criar o ambiente virtual
-* Comando para criar o ambiente: `python -m venv .venv`
-* Comando para ativar o ambiente: `source .venv/bin/activate`
+* Comando para criar o ambiente: `python -m venv .venv_dbt`
+* Comando para ativar o ambiente: `source .venv_dbt/bin/activate`
 
 ## Atualizar o `pip` 
 É muito importante garantir que a versão está atualizada na venv antes dos próximos passos.
@@ -16,17 +16,19 @@ Um -- breve -- passo a passo de como rodar um modelo (ou vários modelos) localm
 * Com o `pip` atualizado, instalar as dependências do `requirements.txt`:  `pip install -r /path/to/requirements.txt`
 
 ## Alterar as credenciais em `profiles.yml`:
-* Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`. Agora o caminho precisa apontar para a sua credencial local. Sugerimos criar uma cópia do arquivo `profiles.yml` original, mantendo as credenciais da cloud.
-* Cria uma pasta na sua `/home` chamada `.dbt`
-* Levar a cópia do arquivo `profiles.yaml` para a pasta
-* Altera o caminho para a credencial local no campo `keyfile`:
+Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`.
+* Criar uma cópia do arquivo `profiles.yml` original fora do repo `queries-basedosdados-dev`,
+* No campo `keyfile` altera o caminho para a credencial local 
 
-Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar o seu modelo (ou modelos) da sua máquina local.
+Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar os modelos no seu ambiente local.
 
 ## Como fazer o teste?
 ### Rodando com o `dbt run`:
-* Comando para executar o modelo: `dbt run --select <path/to/my_model.sql>
-* É importante ressaltar, caso a cópia do arquivo `profiles.yml` não esteja na pasta `home/.dbt`, é necessário passar a flag `--profiles-dir` apontando para o arquivo.
+* Comando para executar o modelo: `dbt run --select <path/to/my_model.sql> --profiles-dir <path/to/profiles.yml>`
+
+### Rodando com o `dbt test`:
+* Comando para executar o modelo: `dbt test --select <path/to/dataset> --profiles-dir <path/to/profiles.yml>`  
+* **Obs:** Como os testes ficam no arquivo `schema.yml` não é possível passar o caminho do `.sql` para realizar testes. 
 
 ### Outros exemplos com o `dbt run`:
 ```
