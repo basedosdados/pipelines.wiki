@@ -6,7 +6,7 @@
 **To do**: 
   * _criar função para extrair a data original do site:_
     * _ftp_
-    * _ckan - no nome do arquivo _
+    * _ckan - no nome do arquivo_
   * _criar função para extrair a data original diretamente do arquivo_
   * _achar uma maneira de separar os flows que atualizaram dados e os que não_
 
