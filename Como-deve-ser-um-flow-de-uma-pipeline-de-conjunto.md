@@ -10,7 +10,7 @@
   * _criar função para extrair a data original do site:_
     * _ftp_
     * _ckan - no nome do arquivo_
-  * _criar função para extrair a data original diretamente do arquivo_
+    * _criar função para download e extrair a data original diretamente do arquivo_
   * _achar uma maneira de separar os flows que atualizaram dados e os que não_
 
 ### 2. Extract and Load:  
@@ -22,7 +22,7 @@
   * _criar função to_download_
     * _csv_
     * _zip_
-  * _criar função para particionar arquivos grandes_
+    * _incluir opção de particionamento para arquivos grandes (chuncks)_
 
 ### 3. Transform: 
   A transformação dos dados rola via dbt na task execute dbt model
