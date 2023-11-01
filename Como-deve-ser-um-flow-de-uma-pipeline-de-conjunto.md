@@ -45,7 +45,7 @@ Usando row acces policy ajusta o permissionamento da base
 Usar `update_django_metadata` 
 
 **To do**:
-* refatorar função para ficar mais legível 
+* refatorar função para ficar com menos ident
 * refatorar pipelines para usar sempre a informação direto da tabela do bq 
 
 ### padronizações importantes:
