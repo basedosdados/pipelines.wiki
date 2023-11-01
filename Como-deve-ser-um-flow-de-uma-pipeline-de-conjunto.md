@@ -1,3 +1,6 @@
+**To do**: 
+  * _criar uma pipeline default com todos esses passos_
+
 ### 1. Check for updates:  
  Verifica na fonte original se existem dados mais atualizados que os metadados
 * data do metadado: `parse_coverage`
