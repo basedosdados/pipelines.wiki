@@ -4,11 +4,11 @@
 * data da fonte original: 
 
 **To do**: 
-  _* criar função para extrair a data original do site:_
-    _* ftp_
-    _* ckan - no nome do arquivo _
-  _* criar função para extrair a data original diretamente do arquivo_
-  _* achar uma maneira de separar os flows que atualizaram dados e os que não_
+  * _criar função para extrair a data original do site:_
+    * _ftp_
+    * _ckan - no nome do arquivo _
+  * _criar função para extrair a data original diretamente do arquivo_
+  * _achar uma maneira de separar os flows que atualizaram dados e os que não_
 
 ### 2. Extract and Load:  
  Buscar contruir as tasks para que apenas extraia os dados e suba no BQ 
@@ -46,7 +46,7 @@ Usar `update_django_metadata`
 
 **To do**:
 * _refatorar função para ficar com menos ident_
-* _refatorar pipelines para usar sempre a informação direto da tabela do bq _
+* _refatorar pipelines para usar sempre a informação direto da tabela do bq_
 
 ### padronizações importantes:
 * incluir sempre nas constantes:
