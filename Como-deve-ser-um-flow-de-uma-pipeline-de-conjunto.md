@@ -4,11 +4,11 @@
 * data da fonte original: 
 
 **To do**: 
-  * criar função para extrair a data original do site quando:
-    * ftp
-    * no nome do arquivo ckan
-  * criar função para extrair a data original diretamente do arquivo
-  * achar uma maneira de separar os flows que atualizaram dados e os que não
+  _* criar função para extrair a data original do site:_
+    _* ftp_
+    _* ckan - no nome do arquivo _
+  _* criar função para extrair a data original diretamente do arquivo_
+  _* achar uma maneira de separar os flows que atualizaram dados e os que não_
 
 ### 2. Extract and Load:  
  Buscar contruir as tasks para que apenas extraia os dados e suba no BQ 
@@ -16,9 +16,9 @@
   * para upload: `create_table_and_upload_to_gcs` 
 
 **To do**:
-  * _criar função to download_
-    * csv
-    * zip
+  * _criar função to_download_
+    * _csv_
+    * _zip_
   * _criar função para particionar arquivos grandes_
 
 ### 3. Transform: 
@@ -45,8 +45,8 @@ Usando row acces policy ajusta o permissionamento da base
 Usar `update_django_metadata` 
 
 **To do**:
-* refatorar função para ficar com menos ident
-* refatorar pipelines para usar sempre a informação direto da tabela do bq 
+* _refatorar função para ficar com menos ident_
+* _refatorar pipelines para usar sempre a informação direto da tabela do bq _
 
 ### padronizações importantes:
 * incluir sempre nas constantes:
