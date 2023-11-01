@@ -8,6 +8,7 @@
   * na tabela
 ### 2. Extract and Load:  
  Buscar contruir as tasks para que apenas extraia os dados e suba no BQ 
+  * caso for necessário renomear e incluir ou excluir colunas usar o `utils/apply_architecture_to_dataframe` 
 ### 3. Transform:  
   A transformação dos dados rola via dbt na task execute dbt model
 ### 4. Tests:
