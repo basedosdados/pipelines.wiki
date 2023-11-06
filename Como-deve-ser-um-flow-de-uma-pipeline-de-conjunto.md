@@ -8,7 +8,7 @@
 
 **To do**: 
   * _Criar função para capturar data de atualização em modelos genéricos:_
-    * _ftp_
+    * _ftp do governo_
     * _ckan - no nome do arquivo_
     * _criar função para download e extrair a data original diretamente do arquivo_
   * _achar uma maneira de separar os flows que atualizaram dados e os que não_
