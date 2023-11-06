@@ -3,11 +3,10 @@
 
 ### 1. Check for updates:  
  Verifica na fonte original se existem dados mais atualizados que os metadados
-* data do metadado: `parse_coverage`
-* data da fonte original: 
+* para extração da data do metadado usar a função `utils/utils/parse_coverage`
 
 **To do**: 
-  * _Criar função para capturar data de atualização em modelos genéricos:_
+  * _Criar função para capturar data de atualização da fonte original em modelos genéricos:_
     * _ftp do governo_
     * _ckan - no nome do arquivo_
     * _criar função para download e extrair a data original diretamente do arquivo_
