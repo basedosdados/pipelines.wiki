@@ -7,7 +7,7 @@
 * data da fonte original: 
 
 **To do**: 
-  * _criar função para extrair a data original do site:_
+  * _Criar função para capturar data de atualização em modelos genéricos:_
     * _ftp_
     * _ckan - no nome do arquivo_
     * _criar função para download e extrair a data original diretamente do arquivo_
