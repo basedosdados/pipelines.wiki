@@ -14,7 +14,7 @@
   * _achar uma maneira de separar os flows que atualizaram dados e os que não_
 
 ### 2. Extract and Load:  
- Buscar contruir as tasks para que apenas extraia os dados e suba no BQ 
+Construir as tasks de modo que o código apenas extraia os dados e os envie para o BQ 
   * caso for necessário renomear e incluir ou excluir colunas usar o `utils/apply_architecture_to_dataframe` 
   * para upload: `create_table_and_upload_to_gcs` 
 
