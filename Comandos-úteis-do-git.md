@@ -28,7 +28,7 @@ Realizando um rebase:
  - `git pull origin master --rebase`
 
 ### Puxar arquivos da main para sua branch 
-muito útil quando surgem arquivos extras que não eram para estar na branch
+muito útil para quando surgem arquivos extras que não eram para estar na branch
 - para um único arquivo: `git checkout main path/to/file.py`
 - para vários arquivos em uma pasta: `git checkout main path/to/dir/`
 
