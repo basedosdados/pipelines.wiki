@@ -8,7 +8,7 @@
 - `git push`
 
 ### Atualizar branchs remotas
-- git remote update origin --prune
+-` git remote update origin --prune`
 
 ### Criando uma branch:
 - `git branch <nome_da_branch>`
