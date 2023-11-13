@@ -22,10 +22,10 @@
 ### 2 formas de atualizar a [branch local com a master](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
 
 Realizando um commit de merge:
- - `git merge master`
+ - `git merge main`
 
 Realizando um rebase:
- - `git pull origin master --rebase`
+ - `git pull origin main --rebase`
 
 ### Puxar arquivos da main para sua branch 
 Muito útil para quando surgem modificações em arquivos que não eram para estar na branch
