@@ -39,17 +39,6 @@ models:
 #### Chaves únicas com mais de uma coluna
 
 ```yaml
-version: 2
-
-models:
-  - name: orders
-    tests:
-      - unique:
-          column_name: "(country_code || '-' || order_id)" 
-```
-#### Chaves únicas com mais de uma coluna para bases grandes
-
-```yaml
 models:
   - name: orders
     tests:
