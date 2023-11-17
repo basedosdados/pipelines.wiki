@@ -3,7 +3,8 @@
 
 ### 1. Check for updates:  
  Verifica na fonte original se existem dados mais atualizados que os metadados
-* para extração da data do metadado usar a função `utils/utils/parse_coverage`
+* cria uma task para puxar a data de atualização da fonte original `get_table_source_max_date()`
+* usar a task `utils/tasks/check_if_data_is_outdated` para comparar com metadados
 
 **To do**: 
   * _Criar função para capturar data de atualização da fonte original em modelos genéricos:_
