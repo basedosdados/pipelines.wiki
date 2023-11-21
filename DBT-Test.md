@@ -13,17 +13,6 @@ models:
               field: id_municipio
 ```
 
-### Nenhum valor nulo na coluna
-
-```yaml
-models:
-  - name: orders
-    columns:
-      - name: order_id
-        tests:
-          - not_null
-```
-
 ### Chaves únicas
 
 ```yaml
@@ -47,4 +36,14 @@ models:
               at_least: 0.05
 ```
 
+### Nenhum valor nulo na coluna
+
+```yaml
+models:
+  - name: orders
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+```
 
