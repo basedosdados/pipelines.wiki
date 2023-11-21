@@ -29,18 +29,6 @@ models:
 ```yaml
 models:
   - name: orders
-    columns:
-      - name: order_id
-        tests:
-          - unique
-          - not_null
-```
-
-#### Chaves únicas com mais de uma coluna
-
-```yaml
-models:
-  - name: orders
     tests:
       - dbt_utils.unique_combination_of_columns:
           combination_of_columns:
