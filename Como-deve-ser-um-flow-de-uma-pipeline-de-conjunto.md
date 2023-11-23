@@ -55,4 +55,4 @@ Usar `update_django_metadata`
 * incluir sempre nas constantes:
   * table_name [TABLE_LIST]
   * url_data [TABLE_NAME_URL_DICT]
-  * architecture [TABLE_NAME_ARCHITECTURE]
+  * architecture [TABLE_NAME_ARCHITECTURE_DICT]
