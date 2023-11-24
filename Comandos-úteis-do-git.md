@@ -41,3 +41,14 @@ Bastante útil quando se trabalha em diversas branches e as modificações ainda
 
 ### Desarquiva modificações:
 - `git stash pop`
+
+## Bug no Pré-commit
+
+- O erro: 
+![image](https://github.com/basedosdados/pipelines/assets/105399231/7a36883d-f8d5-4dbb-b550-e66c41e8e631)
+
+- Resolução: 
+1. Caminhe até o `.pre-commit-hooks.yaml` que o File indica. 
+2. Exclua a linha "stages" do arquivo. 
+3. Caso você não consiga salvar o arquivo via bloco de notas/vscode, precisará abrir o arquivo via terminal do linux através do `sudo nano .pre-commit-hooks.yaml`.
+
