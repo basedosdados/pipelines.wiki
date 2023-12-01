@@ -4,7 +4,7 @@
 ### 1. Check for updates:  
  Verifica na fonte original se existem dados mais atualizados que os metadados
 * cria uma task para puxar a data de atualização da fonte original `get_table_source_max_date()`
-* usar a task `utils/tasks/check_if_data_is_outdated` para comparar com metadados
+* usar a task `from pipelines.utils.metadata.tasks import check_if_data_is_outdated` para comparar com metadados
 
 **To do**: 
   * _Criar função para capturar data de atualização da fonte original em modelos genéricos:_
@@ -42,11 +42,8 @@ Usando row acces policy ajusta o permissionamento da base
 **To do**:
 * _criar macro para que row access policy fique igual ao metadado_
 ### 6. Update metadata:
-Usar `update_django_metadata` 
+Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
 
-**To do**:
-* _refatorar função para ficar com menos ident_
-* _refatorar pipelines para usar sempre a informação direto da tabela do bq_
 
 ### padronizações importantes:
 * incluir sempre nas constantes:
