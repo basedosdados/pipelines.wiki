@@ -26,7 +26,7 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
 
 ### 3. Transform: 
   A transformação dos dados rola via dbt na task execute dbt model
-  * para criar yaml usar a função em `/queries-basedosdados-dev/gists/create_yaml_file.py` 
+  * para criar yaml e arquivos .sql usar a função em `/queries-basedosdados-dev/gists/create_yaml_file.py` 
 
 ### 4. Tests:
   Depois da etapa de transformação, enquanto a pipeline está em desenvolvimento, é necessário passar por alguns testes essenciais:  
