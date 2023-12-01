@@ -1,4 +1,4 @@
-Tutorial de como usar a função `create_yaml_file()`, que cria os arquivos `schema.yml` e `<table_id>.sql` baseada na tabela de arquitetura. Ela fica dentro de `/queries-basedosdados-dev/gists/` e pode ser testada/executada com a criação de um script `test.py` (que está no `gitignore`, assim como no repo de pipelines) ou da forma que preferirem.
+Tutorial de como usar a função `create_yaml_file()`, que cria os arquivos `schema.yml` e `<table_id>.sql` baseada na tabela de arquitetura. Ela fica dentro de `/queries-basedosdados-dev/gists/` e pode ser testada/executada com a criação de um script `test.py` (que está no `gitignore`, assim como no repositório de pipelines) ou da forma como preferirem. A função cria automaticamente os testes para as colunas _linkadas_ com os diretórios na tabela de arquitetura e implementa o testes que verificam a não-nulidade de todas as colunas. Além disso, é possível especificar a(as) coluna(as) escolhida(as) para o teste de chave única através do parâmetro `unique_keys`.
 
 ## **Ativar venv** 
 ```
