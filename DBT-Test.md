@@ -9,7 +9,7 @@ models:
       - name: id_municipio
         tests:
           - relationships:
-              to: ref('br_bd_diretorios_brasil__municipios')
+              to: ref('br_bd_diretorios_brasil__municipio')
               field: id_municipio
 ```
 
