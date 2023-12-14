@@ -37,11 +37,10 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
 * Conexão com diretórios
 * Nenhuma coluna é inteiramente nula
 
+Esses testes já estão incorporados no script de construção do yaml
 
 **To do**:
   * _teste de concordância com o dicionário_
-
-Esses testes já estão incorporados no script de construção do yaml
 
 ### 5. Update metadata e permissionamento:
 Recentemente, percebemos que seria interessante juntar a função de update metadata com a modificação do row acces policy. Agora essa única função faz as duas coisas e os metadados e permissionamento ficam sempre sincronizados. 
