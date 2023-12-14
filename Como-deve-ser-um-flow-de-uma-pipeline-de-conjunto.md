@@ -28,22 +28,25 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
   A transformação dos dados rola via dbt na task execute dbt model
   * para criar yaml e arquivos .sql usar a função em `/queries-basedosdados-dev/gists/create_yaml_file.py` 
 
+**To do**:
+  * _macro de correção de municípios_
+
 ### 4. Tests:
   Depois da etapa de transformação, enquanto a pipeline está em desenvolvimento, é necessário passar por alguns testes essenciais:  
 * Chaves únicas
 * Conexão com diretórios
 * Nenhuma coluna é inteiramente nula
 
-Esses testes já estão incorporados no script de construção do yaml
-
-### 5. Permissionamento:  
-Usando row acces policy ajusta o permissionamento da base
 
 **To do**:
-* _criar macro para que row access policy fique igual ao metadado_
-### 6. Update metadata:
-Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
+  * _teste de concordância com o dicionário_
 
+Esses testes já estão incorporados no script de construção do yaml
+
+### 5. Update metadata e permissionamento:
+Recentemente, percebemos que seria interessante juntar a função de update metadata com a modificação do row acces policy. Agora essa única função faz as duas coisas e os metadados e permissionamento ficam sempre sincronizados. 
+
+Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
 
 ### padronizações importantes:
 * incluir sempre nas constantes:
