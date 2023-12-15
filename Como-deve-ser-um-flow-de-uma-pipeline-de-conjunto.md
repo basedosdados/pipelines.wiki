@@ -42,7 +42,7 @@ Esses testes já estão incorporados no script de construção do yaml
 **To do**:
   * _teste de concordância com o dicionário_
 
-### 5. Update metadata e permissionamento:
+### 5. Update metadata e row_access_policy:
 Recentemente, percebemos que seria interessante juntar a função de update metadata com a modificação do row acces policy. Agora essa única função faz as duas coisas e os metadados e permissionamento ficam sempre sincronizados. 
 
 Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
