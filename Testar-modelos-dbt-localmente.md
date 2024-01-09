@@ -22,7 +22,7 @@ Para que o teste dos modelos seja feito localmente é necessário mudar o caminh
 
 Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar os modelos no seu ambiente local.
 
-## Como fazer o teste?
+## Como rodar o modelo?
 ### Rodando com o `dbt run`:
 * Comando para executar o modelo: `dbt run --select <path/to/my_model.sql> --profiles-dir <path/to/profiles.yml>`
 
