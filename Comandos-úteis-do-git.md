@@ -72,4 +72,5 @@ git stash pop
 1. Caminhe até o `.pre-commit-hooks.yaml` que o File indica. 
 2. Exclua a linha "stages" do arquivo. 
 3. Caso você não consiga salvar o arquivo via bloco de notas/vscode, precisará abrir o arquivo via terminal do linux através do `sudo nano .pre-commit-hooks.yaml`.
+4. Link para o [PR](https://github.com/psf/black/issues/4065) que registra o erro e aponta resoluções
 
