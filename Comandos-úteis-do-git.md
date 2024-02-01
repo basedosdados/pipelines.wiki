@@ -30,6 +30,10 @@ git checkout <nome_da_branch>
 ```
 git log
 ```
+### Reverter commits
+```
+git revert 2f5451f --no-edit
+```
 ### 2 formas de atualizar a [branch local com a master](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
 Realizando um commit de merge:
 ```
