@@ -41,3 +41,30 @@ $ dbt run --select /models/dataset               # run models contained in /mode
 $ dbt run --select /models/dataset/my_model.sql  # run a specific model by its path
 ```
 Mais informações: https://docs.getdbt.com/reference/node-selection/syntax
+
+### Erros ao testar o modelo DBT local
+## Runtime Error: log
+```bash
+Unable to generate access token, if you're using impersonate_service_account,
+  make sure your initial account has the "roles/iam.serviceAccountTokenCreator"
+ role on the account you are trying to impersonate.
+
+{'error': 'invalid_grant', 
+'error_description': 
+'Invalid JWT: Token must be a short-lived token (60 minutes) and in a reasonable timeframe. 
+Check your iat and exp values in the JWT claim.'})
+```
+* O erro ocorre em virtude de um descompasso do horário do WSL2 com o horário do Windows. Por alguns [motivos](https://stackoverflow.com/questions/76274287/how-to-set-wsl2-clock-to-the-pcs-system-clock-from-within-a-c-program-so-that) o horário do WSL pode ficar defasado. Como os tokens de validação de acesso da service account duram 60 minutos, se o horário local do WSL2 tiver uma defasagem maior ocorre o erro.* 
+
+Uma das alternativas para resolver o erro acima é: 
+- No console do Powershell rode o comando abaixo para ver o horário no windows e o horário no WSL2; 
+```bash
+Get-Date; wsl.exe date
+```
+- Abra o console do WSL: ver mais detalhes em [guia](https://tomssl.com/fixing-clock-drift-in-wsl2-using-windows-terminal/)
+```
+#instale 
+sudo apt install ntpdate
+# rode o comando para sincronizar os horários
+sudo ntpdate time.windows.com
+``` 
