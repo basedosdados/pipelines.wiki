@@ -43,7 +43,7 @@ Esses testes já estão incorporados no script de construção do yaml
   * _teste de concordância com o dicionário_
 
 ### 5. Update metadata e row_access_policy:
-Recentemente, percebemos que seria interessante juntar a função de update metadata com a modificação do row acces policy. Agora essa única função faz as duas coisas e os metadados e permissionamento ficam sempre sincronizados. 
+A função de update metadata já realiza a mudança do row acces policy. Essa única função faz a modificação nos metadados e no permissionamento do BQ, assim as duas coisas ficam sempre sincronizadas. 
 
 Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
 
