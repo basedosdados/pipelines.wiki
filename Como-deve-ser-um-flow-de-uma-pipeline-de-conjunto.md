@@ -16,13 +16,8 @@
 ### 2. Extract and Load:  
 Construir as tasks de modo que o código apenas extraia os dados e os envie para o BQ 
   * caso for necessário renomear e incluir ou excluir colunas usar o `utils/apply_architecture_to_dataframe` 
+  * para download dos dados usar a função `to_download` que faz o download com o async o que melhora a velocidade da pipeline
   * para upload: `create_table_and_upload_to_gcs` 
-
-**To do**:
-  * _criar função to_download_
-    * _csv_
-    * _zip_
-    * _incluir opção de particionamento para arquivos grandes (chuncks)_
 
 ### 3. Transform: 
   A transformação dos dados rola via dbt na task execute dbt model
