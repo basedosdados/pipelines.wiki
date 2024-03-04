@@ -22,6 +22,12 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
 ### 3. Transform: 
   A transformação dos dados rola via dbt na task execute dbt model
   * para criar yaml e arquivos .sql usar a função em `/queries-basedosdados-dev/gists/create_yaml_file.py` 
+  * Obs: caso o modelo DBT seja incremental e seja BDPro,  é necessário remover todas as restrições para permitir que o dbt acesse a tabela. Em seguida, as restrições serão reativadas ao rodar o `update_metadata`(passo 5).
+```sql       
+        pre_hook = "DROP ALL ROW ACCESS POLICIES ON {{ this }}",
+        post_hook = [...]
+```
+
 
 **To do**:
   * _macro de correção de municípios_
