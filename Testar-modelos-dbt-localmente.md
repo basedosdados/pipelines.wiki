@@ -41,13 +41,18 @@ Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar os
 # Como rodar o modelo?
 Mais informações: https://docs.getdbt.com/reference/node-selection/syntax
 ### Materializando o modelo no BigQuery:
-* Opoções de comandos para executar o modelo:
+```bash
+# materializa um único modelo pelo nome
+$ dbt run --select dataset_id__table_id --profiles-dir <path/to/profiles.yml>     
 
-```
-$ dbt run --select dataset_id__table_id --profiles-dir <path/to/profiles.yml>           # runs a specific model
-$ dbt run --select model.dateset_id.table_id --profiles-dir <path/to/profiles.yml>      # runs all models in a specific directory
-$ dbt run --select /models/dataset_id --profiles-dir <path/to/profiles.yml>             # run models contained in /models/dataset
-$ dbt run --select /models/dataset/table_id.sql --profiles-dir <path/to/profiles.yml>   # run a specific model by its path
+# materializa todos os modelos em uma pasta      
+$ dbt run --select model.dateset_id.table_id --profiles-dir <path/to/profiles.yml>      
+
+# materializa todos os modelos no caminho 
+$ dbt run --select /models/dataset_id --profiles-dir <path/to/profiles.yml>
+ 
+# materializa um único modelo pelo caminho sql
+$ dbt run --select /models/dataset/table_id.sql --profiles-dir <path/to/profiles.yml> 
 ```
 
 ### Verificando o modelo com os testes incluídos no `schema.yaml` 
