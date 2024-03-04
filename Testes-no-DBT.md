@@ -73,12 +73,11 @@ Uma das alternativas para resolver o erro acima é seguir os passos abaixo (para
 ```bash
 Get-Date; wsl.exe date
 ```
-- No console do WSL instale o seguinte pacote 
+- No console do WSL 
 ```bash
+#instale 
 sudo apt install ntpdate
-```
-- rode o comando para sincronizar os horários
-```bash
+#rode o comando para sincronizar os horários
 sudo ntpdate time.windows.com
 ``` 
 
