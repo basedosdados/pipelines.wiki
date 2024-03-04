@@ -1,0 +1,133 @@
+# Configurações para rodar um modelo dbt localmente
+
+* Clonar o diretório `queries-basedosdados-dev` 
+
+* Acessar o diretório `queries-basedosdados-dev`
+```
+cd <path/do/seu/clone/queries-basedosdados-dev>
+```
+
+* Atualizar o `pip` 
+É muito importante garantir que a versão do pip está atualizada antes dos próximos passos.
+```
+python -m pip install --upgrade pip
+```
+* Instalar o poetry
+```
+pip install poetry
+```
+
+* Criar o ambiente virtual e instalar as dependências 
+```
+poetry install --with=dev && pre-commit install
+```
+* Ative o ambiente virtual
+```
+poetry shell
+```
+* Instalar os pacotes do dbt no ambiente local
+```
+dbt deps
+``` 
+
+
+## Alterar as credenciais em `profiles.yml`:
+Para que o teste dos modelos seja feito localmente é necessário mudar o caminho das credenciais que ficam no arquivo `profiles.yml`.
+* Criar uma cópia do arquivo `profiles.yml` original fora do repo `queries-basedosdados-dev`,
+* No campo `keyfile` altera o caminho para a credencial local (se vc já usou o pacote `basedosdados` ela deve estar em `/home/<user>/.basedosdados/credentials/prod.json`)
+
+Pronto! agora você já tem seu ambiente configurado para desenvolver e rodar os modelos no seu ambiente local.
+
+# Como rodar o modelo?
+Mais informações: https://docs.getdbt.com/reference/node-selection/syntax
+### Materializando o modelo no BigQuery:
+* Opoções de comandos para executar o modelo:
+
+```
+$ dbt run --select dataset_id__table_id --profiles-dir <path/to/profiles.yml>           # runs a specific model
+$ dbt run --select model.dateset_id.table_id --profiles-dir <path/to/profiles.yml>      # runs all models in a specific directory
+$ dbt run --select /models/dataset_id --profiles-dir <path/to/profiles.yml>             # run models contained in /models/dataset
+$ dbt run --select /models/dataset/table_id.sql --profiles-dir <path/to/profiles.yml>   # run a specific model by its path
+```
+
+### Verificando o modelo com os testes incluídos no `schema.yaml` 
+* Comando para executar o modelo: `dbt test --select <path/to/dataset> --profiles-dir <path/to/profiles.yml>`  
+* **Obs:** Como os testes ficam no arquivo `schema.yml` não é possível passar o caminho do `.sql` para realizar testes, mas 
+
+# Erros ao testar o modelo DBT local
+### Runtime Error: log
+```
+Unable to generate access token, if you're using impersonate_service_account,
+  make sure your initial account has the "roles/iam.serviceAccountTokenCreator"
+ role on the account you are trying to impersonate.
+
+{'error': 'invalid_grant', 
+'error_description': 
+'Invalid JWT: Token must be a short-lived token (60 minutes) and in a reasonable timeframe. 
+Check your iat and exp values in the JWT claim.'})
+```
+* O erro ocorre em virtude de um descompasso do horário do WSL2 com o horário do Windows. Por alguns [motivos](https://stackoverflow.com/questions/76274287/how-to-set-wsl2-clock-to-the-pcs-system-clock-from-within-a-c-program-so-that) o horário do WSL pode ficar defasado. Como os tokens de validação de acesso da service account duram 60 minutos, se o horário local do WSL2 tiver uma defasagem maior ocorre o erro.* 
+
+Uma das alternativas para resolver o erro acima é seguir os passos abaixo (para mais detalhes acessar [esse guia](https://tomssl.com/fixing-clock-drift-in-wsl2-using-windows-terminal/)): 
+- No console do Powershell rode o comando abaixo para ver o horário no windows e o horário no WSL2; 
+```bash
+Get-Date; wsl.exe date
+```
+- No console do WSL instale o seguinte pacote 
+```bash
+sudo apt install ntpdate
+```
+- rode o comando para sincronizar os horários
+```bash
+sudo ntpdate time.windows.com
+``` 
+
+# Exemplos de testes a serem adicionados no schema.yaml
+
+### Conexão com diretórios
+
+```yaml
+models:
+  - name: orders
+    columns:
+      - name: id_municipio
+        tests:
+          - relationships:
+              to: ref('br_bd_diretorios_brasil__municipio')
+              field: id_municipio
+```
+
+### Chaves únicas
+
+```yaml
+models:
+  - name: orders
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - country_code
+            - order_id
+```
+### A coluna não é inteiramente nula
+
+```yaml
+models:
+  - name: orders
+    columns:
+      - name: id
+        tests:
+          - dbt_utils.not_null_proportion:
+              at_least: 0.05
+```
+
+### Nenhum valor nulo na coluna
+
+```yaml
+models:
+  - name: orders
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+```
+
