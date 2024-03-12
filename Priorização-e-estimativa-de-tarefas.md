@@ -25,5 +25,5 @@ Atividades Conhecidas | Baixo | Baixo | Alto | Baixo | 2 | PP
 Atividades Conhecidas | Baixo | Baixo | Alto | Médio | 3 | P
 Atividades Complexas / Novas | Baixo | Médio | Médio | Médio | 5 | M
 Atividades Complexas / Novas | Baixo | Alto | Baixo | Alto | 8 | G
-Atividades Complexas / Novas | Alto | Baixo | Alto | Alto | 13 | GG
+Atividades Complexas / Novas | Alto | Alto | Baixo | Alto | 13 | GG
 
