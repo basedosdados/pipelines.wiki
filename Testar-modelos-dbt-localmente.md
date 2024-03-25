@@ -86,7 +86,7 @@ sudo apt install ntpdate
 sudo ntpdate time.windows.com
 ``` 
 
-# Exemplos de testes a serem adicionados no schema.yaml
+# Testes a serem adicionados no schema.yaml
 
 ### Conexão com diretórios
 
@@ -112,26 +112,18 @@ models:
             - country_code
             - order_id
 ```
-### A coluna não é inteiramente nula
-
+### Valores sequenciais (para garantir a completude de anos e meses)
 ```yaml
 models:
-  - name: orders
+  - name: dataset_id__table_id
     columns:
-      - name: id
+      - name: ano
         tests:
-          - dbt_utils.not_null_proportion:
-              at_least: 0.05
-```
-
-### Nenhum valor nulo na coluna
-
-```yaml
-models:
-  - name: orders
-    columns:
-      - name: order_id
+          - dbt_utils.sequential_values:
+              interval: 1
+      - name: mes
         tests:
-          - not_null
+          - dbt_utils.sequential_values:
+              interval: 1
+              group_by_columns: ['ano']
 ```
-
