@@ -34,14 +34,13 @@ git log
 ```
 git revert 2f5451f --no-edit
 ```
-### 2 formas de atualizar a [branch local com a master](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
-Realizando um commit de merge:
+### Atualizar a [branch local com a main](https://medium.com/whatsgooddev/como-atualizar-sua-branch-no-git-de-forma-apropriada-ccbc932c3a1c)
 ```
 git merge main
 ```
-Realizando um rebase:
+Atualizar a main sem sair da branch:
 ```
-git pull origin main --rebase
+git fetch origin main:main
 ```
 
 ### Puxar arquivos da main para sua branch 
