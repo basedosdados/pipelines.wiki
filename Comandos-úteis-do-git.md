@@ -38,7 +38,7 @@ git revert 2f5451f --no-edit
 ```
 git merge main
 ```
-Atualizar a main sem sair da branch:
+### Atualizar a main sem sair da branch:
 ```
 git fetch origin main:main
 ```
