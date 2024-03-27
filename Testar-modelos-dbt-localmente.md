@@ -127,3 +127,12 @@ models:
               interval: 1
               group_by_columns: ['ano']
 ```
+
+### Não nulidade das colunas
+```
+models:
+  - name: dataset_id__table_id
+    description: Table description
+    tests:
+      - not_null_proportion_multiple_columns:
+          at_least: 0.05
