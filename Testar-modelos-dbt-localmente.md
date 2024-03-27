@@ -129,10 +129,11 @@ models:
 ```
 
 ### Não nulidade das colunas
-```
+```yaml
 models:
   - name: dataset_id__table_id
     description: Table description
     tests:
       - not_null_proportion_multiple_columns:
           at_least: 0.05
+```
