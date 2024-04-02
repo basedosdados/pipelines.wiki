@@ -5,12 +5,13 @@
 * Subida de novos dados
 * Correções de dados
 * Correções de metadados
+* Ajustes nas documentações
 
 ## Como é o fluxo?
 - Antes da sprint planning: 
-    - Laura seleciona cards e coloca no status a refinar marcando o analista responsável por aquele card
-    - Analistas avaliam os cards que estão com eles nos quesitos: Incerteza, Complexidade, Conhecimento, Volume. Com essas informações deduzem os pontos de cada card
+    - Laura seleciona os cards que considera mais prioritário e coloca no status a refinar
 - Durante a sprint planing:
+    - analistas avaliam os cards que estão com eles nos quesitos: Incerteza, Complexidade, Conhecimento, Volume. Com essas informações deduzem os pontos de cada card
     - definimos as prioridades de cada um sempre somando menos de 13 pontos
     - caso some mais de 13 pontos separamos em mais de um card
 - Durante a sprint:
