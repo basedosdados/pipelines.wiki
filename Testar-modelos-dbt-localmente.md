@@ -59,6 +59,13 @@ $ dbt run --select /models/dataset/table_id.sql --profiles-dir <path/to/profiles
 * Comando para executar o modelo: `dbt test --select <path/to/dataset> --profiles-dir <path/to/profiles.yml>`  
 * **Obs:** Como os testes ficam no arquivo `schema.yml` não é possível passar o caminho do `.sql` para realizar testes, mas 
 
+# Erro de dbt cloud CLI: 
+![image](https://github.com/basedosdados/pipelines/assets/105399231/20838b87-b195-4502-831c-7a7db71903ee)
+Caso você esteja com esse erro:
+1. Rode `which dbt`
+2. Exclua a `virtualenv` do repositório
+3. Reinstale o processo o `poetry` e crie outra `virtualenv`
+
 # Erros ao testar o modelo DBT local
 ### Runtime Error: log
 ```
