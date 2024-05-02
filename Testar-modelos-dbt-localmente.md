@@ -186,7 +186,8 @@ models:
 1. proportion_allowed_failures: percentual de linhas duplicadas aceitas durante o teste;
 
 
-# Testes Incrementais com config `where` e a macro `custom_get_where_subquery`
+# Testes Incrementais 
+- com config `where` e a macro `custom_get_where_subquery`
 
 ### where
 - O where é inserido a nível do teste e permite inserir lógica SQL para filtrar os dados. 
