@@ -146,7 +146,7 @@ models:
 ```
 
 # Testes customizados
-- Ficam em `models/tests/generic` em queries-basedosdados-dev e queries-basedosdados
+- Ficam em `models/tests/generic` em [queries-basedosdados-dev](https://github.com/basedosdados/queries-basedosdados-dev/tree/main/tests/generic) e [queries-basedosdados](https://github.com/basedosdados/queries-basedosdados/tree/main/tests/generic)
 
 ### custom_relationships.sql
 - Tem duas features adicionais ao teste de `relationships`.
@@ -184,3 +184,46 @@ models:
 ```
 
 1. proportion_allowed_failures: percentual de linhas duplicadas aceitas durante o teste;
+
+
+# Guia de configurações dos testes
+
+
+
+#### where
+- O where é inserido a nível do teste e permite inserir lógica SQL para filtrar os dados. 
+
+```yaml
+models:
+  - name: dataset_id__table_id
+    description: Table description
+    tests:
+      - custom_unique_combinations_of_columns:
+          combination_of_columns:
+            - column_1
+            - colum_2
+          proportion_allowed_failures: 5
+          config:
+                where: "date_column = current_date"
+```
+
+#### uso do where com a macro customizada `custom_get_where_subquery` localizada em models/macros
+
+- A macro detecta a presença da keyword __most_recent_year_month__, especificada na configuração where dentro do arquivo schema.yml de um modelo dbt. Quando identifica essa keyword, a macro executa uma consulta para determinar os valores mais recentes de ano e mês disponíveis nos dados do modelo. Em seguida, substitui a keyword __most_recent_year_month__ pelos valores mais recentes de ano e mês encontrados. Isso permite que o teste seja executado de forma restrita, abordando apenas os dados correspondentes ao período mais recente, garantindo assim um foco eficiente e otimizado na verificação de integridade ou consistência dos dados mais atualizados.
+
+ex. 
+```yaml
+models:
+  - name: dataset_id__table_id
+    description: Table description
+    tests:
+      - custom_unique_combinations_of_columns:
+          combination_of_columns:
+            - column_1
+          proportion_allowed_failures: 5
+          config:
+            where: __most_recent_year_month__
+```
+Ver implementação em [br_bcb_estban](https://github.com/basedosdados/queries-basedosdados/blob/main/models/br_bcb_estban/schema.yml)
+
+
