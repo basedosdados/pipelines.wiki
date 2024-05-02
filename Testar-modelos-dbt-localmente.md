@@ -190,7 +190,7 @@ models:
 
 
 
-#### where
+### where
 - O where é inserido a nível do teste e permite inserir lógica SQL para filtrar os dados. 
 
 ```yaml
@@ -207,7 +207,7 @@ models:
                 where: "date_column = current_date"
 ```
 
-#### uso do where com a macro customizada `custom_get_where_subquery` localizada em models/macros
+#### uso do `where` com a macro customizada `custom_get_where_subquery` localizada em models/macros
 
 - A macro detecta a presença da keyword __most_recent_year_month__, especificada na configuração where dentro do arquivo schema.yml de um modelo dbt. Quando identifica essa keyword, a macro executa uma consulta para determinar os valores mais recentes de ano e mês disponíveis nos dados do modelo. Em seguida, substitui a keyword __most_recent_year_month__ pelos valores mais recentes de ano e mês encontrados. Isso permite que o teste seja executado de forma restrita, abordando apenas os dados correspondentes ao período mais recente, garantindo assim um foco eficiente e otimizado na verificação de integridade ou consistência dos dados mais atualizados.
 
