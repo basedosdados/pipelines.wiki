@@ -186,9 +186,7 @@ models:
 1. proportion_allowed_failures: percentual de linhas duplicadas aceitas durante o teste;
 
 
-# Guia de configurações dos testes
-
-
+# Testes Incrementais com config `where` e a macro `custom_get_where_subquery`
 
 ### where
 - O where é inserido a nível do teste e permite inserir lógica SQL para filtrar os dados. 
@@ -225,5 +223,6 @@ models:
             where: __most_recent_year_month__
 ```
 Ver implementação em [br_bcb_estban](https://github.com/basedosdados/queries-basedosdados/blob/main/models/br_bcb_estban/schema.yml)
+
 
 
