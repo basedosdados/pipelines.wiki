@@ -225,5 +225,47 @@ models:
 ```
 Ver implementação em [br_bcb_estban](https://github.com/basedosdados/queries-basedosdados/blob/main/models/br_bcb_estban/schema.yml)
 
+# Protocolos de testes
+Passos e opções estruturadas para lidar com casos especiais nos testes
 
+####  Protocolo de como lidar com id_municipio (ou outra chave) quando tem poucos casos que não estão no diretório
+
+1. Utilizar o teste customizado custom_relationships
+- O parâmetro `ignore_values` dá  opção de inserir uma lista com valores que serão ignorados durate o teste;
+```yaml
+models:
+  - name: id_sh4
+    description: ID Sistema Harmonizado
+    tests:
+      - custom_relationships:
+        to: ref('br_bd_diretorios_mundo__sistema_harmonizado')
+        field: id_sh4
+        ignore_values: ["'5410'"] # O valor 5410 será ignorado
+```
+
+- O parâmetro `proportion_allowed_failures` dá a opção de especificar um percentual de linhas duplicadas aceitas durante o teste;
+```yaml
+models:
+  - name: id_sh4
+        description: ID Sistema Harmonizado
+        tests:
+          - custom_relationships:
+              to: ref('br_bd_diretorios_mundo__sistema_harmonizado')
+              field: id_sh4
+              proportion_allowed_failures: 10 # O teste so quebra se mais de 10% dos valores não tiverem match
+
+```
+
+2. Utilizar o teste relationships default em conjunto com uma configuração específica com o config where
+```yaml
+models:
+  - name: id_sh4
+    description: ID Sistema Harmonizado
+    tests:
+      - relationships:
+        to: ref('br_bd_diretorios_mundo__sistema_harmonizado')
+        field: id_sh4
+          config:
+                where: "id_sh4 not in ('9999999)"
+```
 
