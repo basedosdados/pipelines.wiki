@@ -139,8 +139,48 @@ models:
 ```yaml
 models:
   - name: dataset_id__table_id
-    description: Table description
+    description: 
     tests:
       - not_null_proportion_multiple_columns:
           at_least: 0.05
 ```
+
+# Testes customizados
+- Ficam em `models/tests/generic` em queries-basedosdados-dev e queries-basedosdados
+
+### custom_relationships.sql
+- Tem duas features adicionais ao teste de `relationships`.
+1. Permite explicitar valores que vão ser ignorados no momento de realizar o teste de relação. 
+2. Definir uma proporção de valores sem correspondência que podem ser tolerados.
+
+```yaml
+models:
+  - name: dataset_id__table_id
+    description: Table description
+    tests:
+      - custom_relationships:
+        to: ref('br_bd_diretorios_mundo__sistema_harmonizado')
+        field: id_sh4
+        ignore_values: ["'5410'"]
+        proportion_allowed_failures: 0 
+```
+1. ignore_values: lista com valores que serão ignorados durate o teste;
+2. proportion_allowed_failures: percentual de linhas duplicadas aceitas durante o teste;
+
+### custom_unique_combination_of_columns.sql
+- Uma feature adicional ao teste `unique_combination_of_columns`
+1. Permite inserir uma proporção de chaves únicas que repetidas que pode ser tolerada. Usar com parcimônia! Pode mascarar repetição de linhas.
+
+```yaml
+models:
+  - name: dataset_id__table_id
+    description: Table description
+    tests:
+      - custom_unique_combinations_of_columns:
+          combination_of_columns:
+            - column_1
+            - colum_2
+          proportion_allowed_failures: 5
+```
+
+1. proportion_allowed_failures: percentual de linhas duplicadas aceitas durante o teste;
