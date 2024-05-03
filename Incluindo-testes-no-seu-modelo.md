@@ -85,7 +85,7 @@ models:
 
 
 ## Testes Incrementais 
-Para tabelas muito grandes é importante que o teste rode apenas nas linhas novas que serão incluidas. Para isso usaremos o config `where` e a keyword `__most_recent_year_month__`
+Para tabelas muito grandes é importante que o teste rode apenas nas linhas novas que serão incluidas. Para isso usaremos o config `where` e uma das keywords `__most_recent_year_month__` | `__most_recent_date__` | `__most_recent_year__`
 
 ### where
 O where é inserido a nível do teste e permite inserir lógica SQL para filtrar os dados. 
