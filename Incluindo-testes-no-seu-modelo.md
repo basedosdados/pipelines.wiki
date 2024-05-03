@@ -93,14 +93,12 @@ models:
      tests:
       - custom_dictionaries:
          table_id: ncm_exportacao #ID da tabela que será testada
-         columns_covered_by_dictionary: #colunas que precisam ser testadas
-          - id_pais
-          - id_via
-          - id_urf
+         columns_covered_by_dictionary: [id_pais, id_via, id_urf] #colunas que precisam ser testadas
          dictionary_model_name: ref('br_me_comex_stat__dicionario') #dicionário que deve ser usado no teste
          config:
             where: __most_recent_year_month__
 ```
+
 ## Testes Incrementais 
 Para tabelas muito grandes é importante que o teste rode apenas nas linhas novas que serão incluidas. Para isso usaremos o config `where` e uma das keywords `__most_recent_year_month__` | `__most_recent_date__` | `__most_recent_year__`
 
