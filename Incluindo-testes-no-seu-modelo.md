@@ -60,7 +60,7 @@ models:
       - custom_relationships:
         to: ref('br_bd_diretorios_mundo__sistema_harmonizado')
         field: id_sh4
-        ignore_values: ["'5410'"] # O valor 5410 será ignorado
+        ignore_values: ["5410"] # O valor 5410 será ignorado
         proportion_allowed_failures: 0 
 ```
 **Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis
