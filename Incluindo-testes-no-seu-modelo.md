@@ -119,7 +119,7 @@ models:
                 where: "date_column = '2024-01-01'"
 ```
 
-### where + `__most_recent_year_month__` | `__most_recent_date__` | `__most_recent_year__`
+### where + keyword
 A macro [custom_get_where_subquery](https://github.com/basedosdados/queries-basedosdados/blob/main/macros/custom_get_where_subquery.sql) detecta a presença de uma das keywords acima e executa uma consulta para determinar os valores mais recentes de ano e mês, data ou ano de uma tabela. Em seguida, substitui a keyword declarada pelos valores mais recentes encontrados, o que garante que o teste seja executado apenas nas linhas mais recentes da tabela.
 
  `__most_recent_year_month__` : a macro faz um query usando as colunas **ano e mes** para identificar a data mais recente;
