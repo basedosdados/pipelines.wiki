@@ -82,8 +82,25 @@ models:
 
 **Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis
 
-
-
+### Dicionários
+- O objetivo deste teste é verificar se todos os valores que estão presentes em colunas de tabelas com dicionário também estão nos dicionários.
+- O teste é aplicado a nível da tabela
+ex.
+```yaml
+models:
+  - name: dataset_id__table_id
+    description: Table description
+     tests:
+      - custom_dictionaries:
+         table_id: ncm_exportacao #ID da tabela que será testada
+         columns_covered_by_dictionary: #colunas que precisam ser testadas
+          - id_pais
+          - id_via
+          - id_urf
+         dictionary_model_name: ref('br_me_comex_stat__dicionario') #dicionário que deve ser usado no teste
+         config:
+            where: __most_recent_year_month__
+```
 ## Testes Incrementais 
 Para tabelas muito grandes é importante que o teste rode apenas nas linhas novas que serão incluidas. Para isso usaremos o config `where` e uma das keywords `__most_recent_year_month__` | `__most_recent_date__` | `__most_recent_year__`
 
