@@ -85,7 +85,7 @@ models:
 ### Dicionários
 - O objetivo deste teste é verificar se todos os valores que estão presentes em colunas de tabelas com dicionário também estão nos dicionários.
 - O teste é aplicado a nível da tabela
-ex.
+
 ```yaml
 models:
   - name: dataset_id__table_id
