@@ -22,11 +22,9 @@ Utilize a cláusula WHERE para restringir os dados ao recorte desejado. Limite a
 
 Evite carregar colunas irrelevantes para o seu trabalho. Após a  cláusula SELECT especifique apenas as colunas que você realmente precisa.O BigQuery armazena os dados de maneira colunar, o que significa que a cada coluna que você não inclui na sua consulta o processamento reduz proporcionalmente.   
 
-Caso deseje levar esses dados para o Python/R/Stata, recomendamos fortemente usar a função: read_sql do nosso pacote e aplicar as dicas acima. Uma vez que você pode levar apenas o recorte desejado que você fez através do query.
+Caso deseje levar esses dados para o Python/R/Stata, recomendamos usar a função read_sql do nosso pacote e aplicar as dicas acima. Assim, você pode levar apenas o recorte desejado que você fez através do query.
 
 Segue o link do nosso tutorial de sql, poderá ajuda-lo em sua consulta: https://www.youtube.com/watch?v=fMo54j1GL6U&t=2s
-
-Após essas etapas, a sua análise ficará mais acessível e fácil.
 
 Caso ainda tenha dúvidas não exite em nos chamar 
 
