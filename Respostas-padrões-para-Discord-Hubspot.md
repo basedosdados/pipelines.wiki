@@ -5,7 +5,7 @@ Ficamos muito felizes em saber do seu interesse em subir dados no nosso data lak
 
 Caso você queira participar da nossa reunião diária e entender melhor como subir os dados, ela ocorre de segunda a sexta, às 12h, na sala-dados-1 do nosso canal do [Discord](https://discord.gg/yW7UGe7jhh)
 
-Caso você já tenha os dados prontos para serem disponibilizados, você pode marcar uma reunião com a gerente de dados (Laura Amaral) diretamente via [Calendly](https://calendly.com/laura-amaral/30min) e alinhar como faremos esse processo.
+Caso você já tenha os dados prontos para serem disponibilizados, você pode marcar uma reunião com a gerente de dados (Laura Amaral) diretamente via [Calendly](https://calendly.com/laura-amaral/30min) e alinhar o processo de subida dos dados.
 
 Agradecemos a mensagem desde já e aguardamos seu contato.
 
