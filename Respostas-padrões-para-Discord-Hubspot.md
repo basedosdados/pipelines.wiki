@@ -3,13 +3,11 @@ Olá, `fulano`. Tudo bem?
 
 Ficamos muito felizes em saber do seu interesse em subir dados no nosso data lake
 
-Caso você queira participar da nossa reunião diária e entender melhor como subir os dados, ela ocorre de segunda a sexta, às 12h, na sala-dados-1 do nosso canal do Discord: [link discord](https://discord.gg/yW7UGe7jhh)
+Caso você queira participar da nossa reunião diária e entender melhor como subir os dados, ela ocorre de segunda a sexta, às 12h, na sala-dados-1 do nosso canal do [Discord](https://discord.gg/yW7UGe7jhh)
 
-Caso você já tenha os dados tratados e prontos para serem disponibilizados, você pode marcar uma reunião com a gerente de dados (Laura Amaral) e alinhar a melhor maneira de subirmos os dados. [link do Calendly](https://calendly.com/laura-amaral/30min)
+Caso você já tenha os dados prontos para serem disponibilizados, você pode marcar uma reunião com a gerente de dados (Laura Amaral) diretamente via [Calendly](https://calendly.com/laura-amaral/30min) e alinhar como faremos esse processo.
 
-Agradecemos imensamente a mensagem desde já. Aguardamos seu contato.
-Abraços
-
+Agradecemos a mensagem desde já e aguardamos seu contato.
 
 ***
 
