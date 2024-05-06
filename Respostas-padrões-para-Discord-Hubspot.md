@@ -56,15 +56,15 @@ Atenciosamente,
 
 ***
 
-### Quando questionarem nossos dados
+### Quando levantarem possíveis problemas nos dados
 
 Olá, `fulano`! Tudo bem?
 
-Obrigado por nos procurar e nos informar sobre o problema com os dados.
+Obrigado por nos procurar
 
-Para entendermos melhor a situação e te ajudar precisamos que você nos envie a consulta SQL ou código que você está utilizando para consultar os dados. Assim, nossa equipe poderá analisar o problema e identificar a possível causa da inconsistência.
+(caso não a pessoa não tenha mandado a query) Para que nossa equipe possa analisar o problema e te ajudar precisamos que você nos envie a consulta SQL ou código que você utilizou para verificar a insconsitência. 
 
-Quando tivermos atualizações entraremos em contato para te informar.
+Quando tivermos atualizações entraremos em contato.
 
 Enquanto isso, caso tenha alguma dúvida ou precise de mais informações, não hesite em nos contatar pelo nosso [Discord](https://discord.gg/yW7UGe7jhh) ou aqui pelo e-mail mesmo
 
