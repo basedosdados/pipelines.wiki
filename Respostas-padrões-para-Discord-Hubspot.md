@@ -16,13 +16,13 @@ Abraços
 # Quando não conseguir acessar dados que são muito pesados
 Olá, `fulano`! Tudo bem?
 
-Esses dados que você tem interesse são muito grandes e por isso para acessá-los sugerimos reduzir o tamanho da query que você está executando. O processo é simples basta seguir  estas etapas:
+Esses dados que você tem interesse são muito grandes e por isso para acessá-los sugerimos reduzir o tamanho da consulta que você está executando. O processo é simples basta seguir  estas etapas:
 
 Utilize a cláusula WHERE para restringir os dados ao recorte desejado. Limite a consulta a um período específico, região ou outro critério relevante para sua análise. Consulte quais as partições desse conjunto para otimizar ainda mais a sua consulta
 
-Evite carregar colunas irrelevantes para o seu trabalho. Após a  cláusula SELECT especifique apenas as colunas que você realmente precisa.O BigQuery armazena os dados de maneira colunar, o que significa que a cada coluna que você não inclui na sua consulta o processamento reduz proporcionalmente.   
+Evite carregar colunas irrelevantes para o seu trabalho. Após a  cláusula SELECT especifique apenas as colunas que você realmente precisa. O BigQuery armazena os dados de maneira colunar, o que significa que a cada coluna que você não inclui na sua consulta o processamento reduz proporcionalmente.   
 
-Caso deseje levar esses dados para o Python/R/Stata, recomendamos usar a função read_sql do nosso pacote e aplicar as dicas acima. Assim, você pode levar apenas o recorte desejado que você fez através do query.
+Caso deseje levar esses dados para o Python/R/Stata, recomendamos usar a função read_sql do nosso pacote e aplicar as dicas acima. Assim, você pode levar apenas o recorte desejado que você fez através da consulta.
 
 Segue o link do nosso tutorial de sql, poderá ajuda-lo em sua consulta: https://www.youtube.com/watch?v=fMo54j1GL6U&t=2s
 
@@ -64,7 +64,7 @@ Olá, `fulano`! Tudo bem?
 
 Obrigado por nos procurar e nos informar sobre o problema com os dados.
 
-Para entendermos melhor a situação e te ajudar precisamos que você nos envie a query ou código que você está utilizando para consultar os dados. Assim, nossa equipe poderá analisar o problema e identificar a possível causa da inconsistência.
+Para entendermos melhor a situação e te ajudar precisamos que você nos envie a consulta SQL ou código que você está utilizando para consultar os dados. Assim, nossa equipe poderá analisar o problema e identificar a possível causa da inconsistência.
 
 Assim que tivermos uma solução, entraremos em contato para te informar sobre o andamento da investigação e te apresentar os resultados.
 
