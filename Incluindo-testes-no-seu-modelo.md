@@ -63,7 +63,7 @@ models:
         ignore_values: ["5410"] # O valor 5410 será ignorado
         proportion_allowed_failures: 0 
 ```
-**Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis
+**Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis. De preferencia adicionar essas informações na descrição da tabela para que o usuário seja informado dessas exceções
 
 ### Chave única customizada
 Permite inserir uma proporção de chaves únicas que repetidas que pode ser tolerada. Usar com parcimônia! Pode mascarar repetição de linhas.
@@ -80,7 +80,7 @@ models:
           proportion_allowed_failures: 0.05
 ```
 
-**Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis
+**Atenção**: caso utilize esse teste é essencial documentar nos metadados da tabela quais exceções foram aplicadas e porque elas são aceitáveis. De preferencia adicionar essas informações na descrição da tabela para que o usuário seja informado dessas exceções
 
 ### Dicionários
 - O objetivo deste teste é verificar se todos os valores que estão presentes em colunas de tabelas com dicionário também estão nos dicionários.
