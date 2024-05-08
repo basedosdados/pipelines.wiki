@@ -93,9 +93,8 @@ models:
     description: Table description
      tests:
       - custom_dictionaries:
-         table_id: ncm_exportacao #ID da tabela que será testada
          columns_covered_by_dictionary: [id_pais, id_via, id_urf] #colunas que precisam ser testadas
-         dictionary_model_name: ref('br_me_comex_stat__dicionario') #dicionário que deve ser usado no teste
+         dictionary_model: ref('br_me_comex_stat__dicionario') #dicionário que deve ser usado no teste
          config:
             where: __most_recent_year_month__
 ```
