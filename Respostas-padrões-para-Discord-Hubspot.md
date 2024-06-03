@@ -5,7 +5,7 @@ Ficamos muito felizes em saber do seu interesse contribuir com o projeto!
 
 Para contribuir com a disponibilização de dados precisamos que você tenha: 
 1. Disponibilidade de reuniões semanais qualquer dia da semana as 12h
-2. Familiaridade com o Python ou R para tratamento de dados (preferencialmente python)
+2. Familiaridade em coleta e tratamento de dados com o Python(módulos `request` e `pandas`) ou R
 3. Conhecimentos básicos de git (saber criar uma branch, fazer commits e abrir um PR)
 
 Caso te falte conhecimentos no ponto 2 ou 3 podemos indicar cursos para você fazer antes de entrar no voluntariado. Temos um [tutorial](https://basedosdados.github.io/mais/colab_data/#como-funciona-o-processo) de como funciona o processo, se quiser já dar uma olhada, vc pode ter uma noção se possui os conhecimentos necessários (não precisa ter o conhecimento do passo 7, já que a parte de subir no google cloud a gente da um apoio maior). 
