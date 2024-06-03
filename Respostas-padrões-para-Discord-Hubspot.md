@@ -1,11 +1,18 @@
-### Quando tiver interesse em subir dados
-Olá, `fulano`. Tudo bem?
+### Quando tiver interesse em contribuir com a BD de maneira genérica
+Olá, tudo bem?
 
-Ficamos muito felizes em saber do seu interesse em subir dados no nosso data lake
+Ficamos muito felizes em saber do seu interesse contribuir com o projeto!
 
-Caso você queira participar da nossa reunião diária e entender melhor como subir os dados, ela ocorre de segunda a sexta, às 12h, na sala-dados-1 do nosso canal do [Discord](https://discord.gg/yW7UGe7jhh)
+Para contribuir com a disponibilização de dados precisamos que você tenha: 
+1. Disponibilidade de reuniões semanais qualquer dia da semana as 12h
+2. Familiaridade com o Python ou R para tratamento de dados (preferencialmente python)
+3. Conhecimentos básicos de git (saber criar uma branch, fazer commits e abrir um PR)
 
-Caso você já tenha os dados prontos para serem disponibilizados, você pode marcar uma reunião com a gerente de dados (Laura Amaral) diretamente via [Calendly](https://calendly.com/laura-amaral/30min) e alinhar o processo de subida dos dados.
+Caso te falte conhecimentos no ponto 2 ou 3 podemos indicar cursos para você fazer antes de entrar no voluntariado. Temos um [tutorial](https://basedosdados.github.io/mais/colab_data/#como-funciona-o-processo) de como funciona o processo, se quiser já dar uma olhada, vc pode ter uma noção se possui os conhecimentos necessários (não precisa ter o conhecimento do passo 7, já que a parte de subir no google cloud a gente da um apoio maior). 
+
+Caso você tenha interesse em desenvolver mais as habilidades de análise de dados, como a construção de gráficos e análises estatísticas, podemos também desenvolver uma parceria mais focada na divulgação dos dados. Permitir que os usuários visualizem o que é possível fazer com os dados é um  processo muito importante para a nossa ONG e dependemos muito da comunidade de voluntários para desenvolve-la. É possível fazer algo mais simples, como um post no linkedin ou outra rede social ou algo mais complexo como desenvolver um artigo no medium usando dados disponibilizados na BD. Nesse caso você tem muito mais liberdade de linguagens de programação e softwares, pode usar o que quiser. Quando a análise estiver pronta a gente divulga nas nossas redes sociais.
+
+Se alguma dessas opções te interessou, para iniciar o processo de voluntariado é só participar da nossa reunião de dados para gente conversar, ela ocorre de segunda a sexta, às 12h, na sala-dados-1 do nosso canal do Discord
 
 Agradecemos a mensagem desde já e aguardamos seu contato.
 
