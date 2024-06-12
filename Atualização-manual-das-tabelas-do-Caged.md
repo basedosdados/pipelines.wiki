@@ -13,7 +13,7 @@ cd <path_to_queries_basedosdados_dev>
 nano models/br_me_caged/code/crawler_caged.py
 ```
 
-#### 4. Alterar as constants **`YEARMONTH`** e **`TABLE`** para os valores de AAAAMM e nome da tabela que deseja subir (i.e `microdados_movimentacao`, microdados_movimentacao_excluida` ou `microdados_fora_prazo`):
+#### 4. Alterar as constants **`YEARMONTH`** e **`TABLE`** para os valores de AAAAMM e nome da tabela que deseja subir (i.e `microdados_movimentacao`, `microdados_movimentacao_excluida` ou `microdados_fora_prazo`):
 ```py
 if __name__ == '__main__':
     YEARMONTH = 'YYYYMM'
