@@ -1,4 +1,4 @@
-### Quando tiver interesse em contribuir com a BD de maneira genérica
+### Interesse em contribuir com a BD de maneira genérica
 Olá, tudo bem?
 
 Ficamos muito felizes em saber do seu interesse contribuir com o projeto!
@@ -18,7 +18,7 @@ Agradecemos a mensagem desde já e aguardamos seu contato.
 
 ***
 
-### Quando não conseguir acessar dados que são muito pesados
+### Não conseguiu acessar dados por serem muito pesados
 Olá, `fulano`! Tudo bem?
 
 Esses dados que você tem interesse são muito grandes e por isso para acessá-los sugerimos reduzir o tamanho da consulta que você está executando. O processo é simples basta seguir  estas etapas:
@@ -38,7 +38,7 @@ Abraços,
 
 ***
 
-### Quando pedirem informações sobre dados que não estão no nosso datalake
+### Informações sobre dados que não estão no nosso datalake
 
 Olá, `fulano`! Tudo bem?
 
@@ -50,7 +50,7 @@ Atenciosamente,
 
 ***
 
-### Quando pedirem para mudar informações cadastrais pessoais
+### Mudar informações cadastrais pessoais
 
 Olá, `fulano`! Tudo bem?
 
@@ -63,7 +63,7 @@ Atenciosamente,
 
 ***
 
-### Quando levantarem possíveis problemas nos dados
+### Problemas encontrados nos dados
 
 Olá, `fulano`! Tudo bem?
 
@@ -77,3 +77,12 @@ Enquanto isso, caso tenha alguma dúvida ou precise de mais informações, não 
 
 Atenciosamente,
 
+### Pergunta uma informação direta
+
+Olá, tudo bem?
+
+A base dos dados tem como objetivo que a distância entre você e sua análise seja apenas uma boa pergunta. Entretanto queremos que as respostas obtidas pela nossa plataforma sejam confiáveis e baseadas em dados, por isso, disponibilizamos um acesso facilitado a bases de dados públicas completas. Ainda é necessário que você saiba um pouco SQL, R ou Python para obter sua resposta, mas você fica livre de todo o trabalho de coletar e compatibilizar os dados. Caso não tenha nenhum desses conhecimentos e queira aprender a responder perguntas com o SQL, desenvolvemos um [curso](https://info.basedosdados.org/bd-edu-sql) especialmente para usuários iniciantes. Não conheço muito de dados agropecuários, mas você pode usar [nossa busca](https://basedosdados.org/dataset?tag=agropecuaria&page=1) para encontrar os dados que procura. A nossa solução te atende?
+
+Qualque dúvida sigo a disposição
+
+Abraços
