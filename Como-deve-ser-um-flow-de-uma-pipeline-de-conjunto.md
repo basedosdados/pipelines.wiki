@@ -41,9 +41,6 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
 
 Esses testes já estão incorporados no script de construção do yaml
 
-**To do**:
-
-
 ### 5. Update metadata e row_access_policy:
 A função de update metadata já realiza a mudança do row acces policy. Essa única função faz a modificação nos metadados e no permissionamento do BQ, assim as duas coisas ficam sempre sincronizadas. 
 
