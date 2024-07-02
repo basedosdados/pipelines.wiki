@@ -45,9 +45,3 @@ Esses testes já estão incorporados no script de construção do yaml
 A função de update metadata já realiza a mudança do row acces policy. Essa única função faz a modificação nos metadados e no permissionamento do BQ, assim as duas coisas ficam sempre sincronizadas. 
 
 Usar `from pipelines.utils.metadata.tasks import update_django_metadata`
-
-### padronizações importantes:
-* incluir sempre nas constantes:
-  * table_name [TABLE_LIST]
-  * url_data [TABLE_NAME_URL_DICT]
-  * architecture [TABLE_NAME_ARCHITECTURE_DICT]
