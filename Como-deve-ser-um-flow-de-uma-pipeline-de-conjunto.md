@@ -37,11 +37,12 @@ Construir as tasks de modo que o código apenas extraia os dados e os envie para
 * Chaves únicas
 * Conexão com diretórios
 * Nenhuma coluna é inteiramente nula
+* Concordância com o dicionário
 
 Esses testes já estão incorporados no script de construção do yaml
 
 **To do**:
-  * _teste de concordância com o dicionário_
+
 
 ### 5. Update metadata e row_access_policy:
 A função de update metadata já realiza a mudança do row acces policy. Essa única função faz a modificação nos metadados e no permissionamento do BQ, assim as duas coisas ficam sempre sincronizadas. 
