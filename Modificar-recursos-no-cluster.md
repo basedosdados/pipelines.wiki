@@ -12,8 +12,6 @@ Vocabulário:
 ### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a função KubernetesRun
 
 
-
-
 ```python
 from prefect.run_configs import KubernetesRun
 
@@ -31,8 +29,5 @@ Link para o [flow](https://github.com/basedosdados/pipelines/blob/main/pipelines
 
 
 
-## Quais são os impactos?
+### Quais são os impactos?
 - Os valores de CPU limit são alterados somente para o flow
-
-## Como monitorar as runs?
-- 
