@@ -9,7 +9,7 @@ Vocabulário:
 - **Flow runs e jobs**: Para cada flow run, um job é criado dentro do namespace especificado. Quando o job é deployado no cluster kubernetes, o Kubernetes aloca um pod fazer a execução.
 
 
-### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a classe **KubernetesRun**
+### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a classe [KubernetesRun](https://docs-v1.prefect.io/api/latest/run_configs.html#kubernetesrun)
 
 **Os limites modificados são válidos somente para este Flow**
 
