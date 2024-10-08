@@ -11,6 +11,7 @@ Vocabulário:
 
 ### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a função KubernetesRun
 
+**Os limites modificados são válidos somente para este flow**
 
 ```python
 from prefect.run_configs import KubernetesRun
