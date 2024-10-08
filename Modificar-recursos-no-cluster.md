@@ -9,9 +9,9 @@ Vocabulário:
 - **Flow runs e jobs**: Para cada flow run, um job é criado dentro do namespace especificado. Quando o job é deployado no cluster kubernetes, o Kubernetes aloca um pod fazer a execução.
 
 
-### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a função KubernetesRun
+### Para modificar a alocação de recursos, basta alterar os parâmetros de configuração das runs com a classe **KubernetesRun**
 
-**Os limites modificados são válidos somente para este flow**
+**Os limites modificados são válidos somente para este Flow**
 
 ```python
 from prefect.run_configs import KubernetesRun
@@ -27,8 +27,3 @@ Link para o [flow](https://github.com/basedosdados/pipelines/blob/main/pipelines
 - *memory_limit* = limite de memória alocado no pod para a Run;
 - *memory_request* = valor de memória alocado no início da Run;
 - *cpu_limit* = quantidade de CPUs alocados
-
-
-
-### Quais são os impactos?
-- Os valores de CPU limit são alterados somente para o flow
