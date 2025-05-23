@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Esse documento está desatualizado, siga o [CONTRIBUTING.md](https://github.com/basedosdados/pipelines/blob/main/CONTRIBUTING.md)
+
 # Protocolo de inclusão de testes
 1. Incluir as colunas no teste de chave única
 2. Incluir testes específicos. Liste o que você sabe sobre a base e busque testes que avaliam se o que você sabe se verifica.
