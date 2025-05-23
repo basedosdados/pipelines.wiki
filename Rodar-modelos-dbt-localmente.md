@@ -1,4 +1,5 @@
-
+> [!CAUTION]
+> Esse documento está desatualizado, siga o [CONTRIBUTING.md](https://github.com/basedosdados/pipelines/blob/main/CONTRIBUTING.md)
 
 # Configurações para rodar um modelo dbt localmente
 
