@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Esse documento está desatualizado, siga o [CONTRIBUTING.md](https://github.com/basedosdados/pipelines/blob/main/CONTRIBUTING.md)
+
 Tutorial de como usar a função `create_yaml_file()`, que cria os arquivos `schema.yml` e `<table_id>.sql` baseada na tabela de arquitetura. 
 
 Ela fica dentro de `/queries-basedosdados-dev/gists/` e pode ser testada/executada com a criação de um script `test.py` (que está no `gitignore`, assim como no repositório de pipelines) ou da forma como preferirem. 
