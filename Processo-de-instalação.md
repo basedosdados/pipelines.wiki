@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Esse documento está desatualizado, siga o [CONTRIBUTING.md](https://github.com/basedosdados/pipelines/blob/main/CONTRIBUTING.md)
+
 ## Instalar o WSL 2 - Ubuntu
 * Se você usa o windows é essencial Instalar o WSL 2 - Ubuntu
 * Siga esse [passo a passo](https://learn.microsoft.com/pt-br/windows/wsl/install) 
